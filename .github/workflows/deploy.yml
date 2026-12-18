@@ -36,7 +36,7 @@ jobs:
     steps:
       - name: fence
         if: runner.environment == 'github-hosted' && runner.os == 'Linux' && runner.arch == 'X64'
-        uses: openai/fence@5535fc9f7c81384d308ffe32b83501f1d3d29b5c # pin@v0.17.0
+        uses: openai/fence@18976ccaadd8b5f75a4cd02c9a5a7bd9d565db9b # pin@v0.18.0
 
       # https://github.com/github/branch-deploy/blob/d3c24bd92505e623615b75ffdfac5ed5259adbdb/docs/merge-commit-strategy.md
       - name: deployment check
@@ -56,7 +56,7 @@ jobs:
     steps:
       - name: fence
         if: runner.environment == 'github-hosted' && runner.os == 'Linux' && runner.arch == 'X64'
-        uses: openai/fence@5535fc9f7c81384d308ffe32b83501f1d3d29b5c # pin@v0.17.0
+        uses: openai/fence@18976ccaadd8b5f75a4cd02c9a5a7bd9d565db9b # pin@v0.18.0
         with:
           mode: audit
           allowlist: |
@@ -114,7 +114,7 @@ jobs:
     steps:
       - name: fence
         if: runner.environment == 'github-hosted' && runner.os == 'Linux' && runner.arch == 'X64'
-        uses: openai/fence@5535fc9f7c81384d308ffe32b83501f1d3d29b5c # pin@v0.17.0
+        uses: openai/fence@18976ccaadd8b5f75a4cd02c9a5a7bd9d565db9b # pin@v0.18.0
         with:
           allow_github_artifacts: true
 
@@ -164,7 +164,7 @@ jobs:
     steps:
       - name: fence
         if: runner.environment == 'github-hosted' && runner.os == 'Linux' && runner.arch == 'X64'
-        uses: openai/fence@5535fc9f7c81384d308ffe32b83501f1d3d29b5c # pin@v0.17.0
+        uses: openai/fence@18976ccaadd8b5f75a4cd02c9a5a7bd9d565db9b # pin@v0.18.0
 
       - name: deploy
         id: deployment
